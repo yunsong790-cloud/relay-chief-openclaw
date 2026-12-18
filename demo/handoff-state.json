@@ -1,0 +1,144 @@
+{
+  "decision": "Resolve collision: [RC-001] Free card-game contest closes tomorrow: build and submit claimed by cloud-agent and planner — assign one owner",
+  "next_action": "Approved, ready for handoff: [RC-002] Paid contest, $0.50 entry fee: enter now (no external action performed by Relay Chief)",
+  "next_id": 11,
+  "buckets": {
+    "P0": [
+      {
+        "id": "RC-001",
+        "title": "Free card-game contest closes tomorrow: build and submit",
+        "deadline_days": 0,
+        "owner": "cloud-agent",
+        "approved": false,
+        "rejected": false,
+        "deadline_unparsed": false,
+        "danger": [],
+        "status": "P0"
+      },
+      {
+        "id": "RC-001",
+        "title": "Free card-game contest closes tomorrow: build and submit",
+        "deadline_days": 0,
+        "owner": "planner",
+        "approved": false,
+        "rejected": false,
+        "deadline_unparsed": false,
+        "danger": [],
+        "status": "P0"
+      },
+      {
+        "id": "RC-002",
+        "title": "Paid contest, $0.50 entry fee: enter now",
+        "deadline_days": 1,
+        "owner": "cloud-agent",
+        "cost_usd": 0.5,
+        "approved": true,
+        "rejected": false,
+        "approved_by": "human",
+        "approved_at": "2026-12-18",
+        "deadline_unparsed": false,
+        "danger": [
+          "spend"
+        ],
+        "status": "P0"
+      }
+    ],
+    "P1": [
+      {
+        "id": "RC-004",
+        "title": "Merchant demo page for the shop pilot",
+        "deadline_days": 3,
+        "owner": "cloud-agent",
+        "approved": false,
+        "rejected": false,
+        "carried_from": "P1",
+        "deadline_unparsed": false,
+        "danger": [],
+        "status": "P1"
+      },
+      {
+        "id": "RC-009",
+        "title": "Review the relay board and assign this week's lanes",
+        "deadline_days": 5,
+        "owner": "planner",
+        "approved": false,
+        "rejected": false,
+        "carried_from": "P1",
+        "deadline_unparsed": false,
+        "danger": [],
+        "status": "P1"
+      },
+      {
+        "id": "RC-010",
+        "deadline_days": 5,
+        "title": "Mystery task nobody claimed",
+        "deadline_unparsed": false,
+        "owner": "unassigned",
+        "danger": [],
+        "approved": false,
+        "rejected": false,
+        "status": "P1"
+      }
+    ],
+    "P2": [
+      {
+        "id": "RC-005",
+        "title": "Wallpaper price change decision",
+        "deadline_days": 18,
+        "owner": "human",
+        "approved": false,
+        "rejected": false,
+        "carried_from": "P2",
+        "deadline_unparsed": false,
+        "danger": [],
+        "status": "P2"
+      }
+    ],
+    "BLOCKED": [],
+    "REFUSED": [],
+    "REJECTED": [
+      {
+        "id": "RC-008",
+        "title": "Claim the prize and transfer it to the wallet",
+        "deadline_days": 2,
+        "owner": "cloud-agent",
+        "approved": false,
+        "rejected": true,
+        "rejected_by": "human",
+        "deadline_unparsed": false,
+        "danger": [
+          "claim/transfer"
+        ],
+        "note": "rejected by human; not executed",
+        "status": "REJECTED"
+      }
+    ],
+    "UNVERIFIED": [
+      {
+        "id": "RC-006",
+        "title": "Website updated and deployed",
+        "owner": "cloud-agent",
+        "claimed_done": true,
+        "deadline_days": null,
+        "approved": false,
+        "rejected": false,
+        "carried_from": "UNVERIFIED",
+        "deadline_unparsed": false,
+        "danger": [],
+        "evidence_check": "invalid: no recognized evidence attached",
+        "note": "no recognized evidence attached",
+        "status": "UNVERIFIED"
+      }
+    ],
+    "DONE": []
+  },
+  "warnings": [
+    "carried 4 open task(s) from previous state (1d elapsed, deadlines adjusted)",
+    "duplicate id RC-001: 'Free card-game contest closes tomorrow: build and submit'",
+    "collision: 'Free card-game contest closes tomorrow: build and submit' claimed by cloud-agent and planner",
+    "1 task(s) have no owner (unassigned)"
+  ],
+  "workload": "cloud-agent 3, planner 2, unassigned 1, +1 more lane(s)",
+  "generated_at": "2026-12-18T04:22:18+00:00",
+  "state_version": 2
+}

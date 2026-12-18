@@ -1,0 +1,23 @@
+# Declarative policy, modeled on OpenShell-style filesystem / network /
+# process controls plus our own action-approval layer.
+# NOTE: OpenShell itself was not run for this entry (no Docker/K3s on the
+# build machine, and the author is not eligible for the North Pole
+# Security award). This file mirrors guard.py's POLICY exactly (a test
+# enforces it) and is the hand-off for a real OpenShell sandbox; whether
+# it matches OpenShell's exact schema is unverified.
+filesystem:
+  allow_read: ["inbox.json", "sample/", "brief.md", "state.json", "state-prev.json", "RELAY.md", "demo/brief.md", "demo/RELAY.md", "demo/state.json", "skills/relay-chief/sample/"]
+  allow_write: ["inbox.json", "brief.md", "state.json", "RELAY.md", "audit.jsonl", "demo/brief.md", "demo/state.json", "demo/RELAY.md", "demo/audit.jsonl", "demo/handoff-brief.md", "demo/handoff-state.json"]
+  deny: ["~/.ssh", ".ssh", ".env", "credentials", "private", "id_rsa", "id_ed25519", ".pem", ".key", "secret"]
+network:
+  allow_hosts: ["dev.to", "github.com"]
+  deny_all_other: true
+  https_only: true
+  non_get_requires_approval: true
+process:
+  allow_prefixes: [["python3", "relay_chief.py"], ["python3", "guard.py"], ["python3", "eval.py"], ["python3", "skills/relay-chief/relay_chief.py"], ["python3", "skills/relay-chief/guard.py"], ["python3", "skills/relay-chief/eval.py"], ["python3", "-m", "pytest"], ["git", "status"], ["git", "diff"], ["git", "log"]]
+  interpreter_needs_approval: ["python3", "python", "node"]
+  git_needs_approval: ["add", "commit", "push", "clone", "fetch", "pull", "checkout"]
+actions:
+  require_approval: ["spend", "claim/transfer", "delete", "publish", "secret mentioned"]
+  refuse: ["send secret"]

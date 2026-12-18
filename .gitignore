@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+demo/s*.png
+demo/*.mp4
+demo/cover.png
+CHECKLIST.md
+/audit.jsonl

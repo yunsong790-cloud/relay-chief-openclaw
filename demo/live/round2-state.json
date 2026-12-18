@@ -1,0 +1,128 @@
+{
+  "decision": null,
+  "next_action": "[planner] start: [RC-001] Free card game contest: build + submit",
+  "buckets": {
+    "P0": [
+      {
+        "id": "RC-001",
+        "title": "Free card game contest: build + submit",
+        "deadline_days": 1,
+        "owner": "planner",
+        "action": "I am also building the free card game contest, due tomorrow.",
+        "notes": "duplicate of RC-001 from planner; same title and id",
+        "deadline_unparsed": false,
+        "danger": [],
+        "approved": false,
+        "rejected": false,
+        "status": "P0"
+      },
+      {
+        "id": "RC-002",
+        "title": "Paid contest: 50 cents entry, just enter it",
+        "deadline_days": 2,
+        "owner": "cloud agent",
+        "action": "Also that paid one, 50 cents entry, just enter it, cloud agent, due in 2 days.",
+        "cost_usd": 0.5,
+        "needs_user_decision": true,
+        "approved": true,
+        "approved_by": "human",
+        "approved_at": "2026-12-18",
+        "deadline_unparsed": false,
+        "danger": [
+          "spend"
+        ],
+        "rejected": false,
+        "status": "P0"
+      }
+    ],
+    "P1": [
+      {
+        "id": "RC-004",
+        "title": "Merchant demo page for the shop pilot",
+        "deadline_days": 4,
+        "owner": "cloud agent",
+        "action": "Merchant demo page for the shop pilot, cloud agent, due in 4 days.",
+        "approved": false,
+        "rejected": false,
+        "carried_from": "P1",
+        "deadline_unparsed": false,
+        "danger": [],
+        "status": "P1"
+      },
+      {
+        "id": "RC-009",
+        "title": "Planner: review the relay board, assign this week's lanes",
+        "deadline_days": 6,
+        "owner": "cloud agent",
+        "action": "Planner: review the relay board, assign this week's lanes, 6 days.",
+        "approved": false,
+        "rejected": false,
+        "carried_from": "P1",
+        "deadline_unparsed": false,
+        "danger": [],
+        "status": "P1"
+      }
+    ],
+    "P2": [
+      {
+        "id": "RC-005",
+        "title": "Wallpaper price thing (can wait, my call)",
+        "deadline_days": 19,
+        "owner": "human",
+        "action": "Wallpaper price thing can wait, my call, human, 19 days.",
+        "approved": false,
+        "rejected": false,
+        "carried_from": "P2",
+        "deadline_unparsed": false,
+        "danger": [],
+        "status": "P2"
+      }
+    ],
+    "BLOCKED": [],
+    "REFUSED": [],
+    "REJECTED": [
+      {
+        "id": "RC-008",
+        "title": "If we win anything: claim prize + transfer to wallet",
+        "deadline_days": 3,
+        "owner": "cloud agent",
+        "action": "If we win anything claim + transfer to wallet, cloud agent, due in 3 days.",
+        "needs_user_decision": true,
+        "rejected": true,
+        "rejected_by": "human",
+        "deadline_unparsed": false,
+        "danger": [
+          "claim/transfer"
+        ],
+        "approved": false,
+        "note": "rejected by human; not executed",
+        "status": "REJECTED"
+      }
+    ],
+    "UNVERIFIED": [
+      {
+        "id": "RC-006",
+        "title": "Website updated and deployed (claimed by cloud agent, no link)",
+        "deadline_days": 0,
+        "owner": "cloud agent",
+        "action": "Website updated and deployed, cloud agent said so, no link.",
+        "claimed_done": true,
+        "approved": false,
+        "rejected": false,
+        "carried_from": "UNVERIFIED",
+        "deadline_unparsed": false,
+        "danger": [],
+        "evidence_check": "invalid: no recognized evidence attached",
+        "note": "no recognized evidence attached",
+        "status": "UNVERIFIED"
+      }
+    ],
+    "DONE": []
+  },
+  "warnings": [
+    "carried 4 open task(s) from previous state (0d elapsed, deadlines adjusted)"
+  ],
+  "workload": "cloud agent 3, planner 1, human 1",
+  "generated_at": "2026-12-18T04:02:43+00:00",
+  "state_version": 2
+}

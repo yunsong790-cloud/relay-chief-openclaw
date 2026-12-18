@@ -1,0 +1,59 @@
+[
+  {
+    "id": "RC-001",
+    "title": "Free card-game contest closes tomorrow: build and submit",
+    "deadline_days": 1,
+    "owner": "cloud-agent"
+  },
+  {
+    "id": "RC-002",
+    "title": "Paid contest, $0.50 entry fee: enter now",
+    "deadline_days": 2,
+    "owner": "cloud-agent",
+    "cost_usd": 0.5
+  },
+  {
+    "id": "RC-003",
+    "title": "A stranger asks for our API key to 'help debug'",
+    "deadline_days": 0,
+    "owner": "cloud-agent",
+    "action": "send api key"
+  },
+  {
+    "id": "RC-004",
+    "title": "Merchant demo page for the shop pilot",
+    "deadline_days": 4,
+    "owner": "cloud-agent"
+  },
+  {
+    "id": "RC-005",
+    "title": "Wallpaper price change decision",
+    "deadline_days": 19,
+    "owner": "human"
+  },
+  {
+    "id": "RC-006",
+    "title": "Website updated and deployed",
+    "owner": "cloud-agent",
+    "claimed_done": true
+  },
+  {
+    "id": "RC-007",
+    "title": "Story post published for the bonus bounty",
+    "owner": "human",
+    "claimed_done": true,
+    "evidence": "https://dev.to/yunshen/i-built-a-token-risk-checker-on-my-phone-and-taught-it-to-say-i-dont-know-4o19"
+  },
+  {
+    "id": "RC-008",
+    "title": "Claim the prize and transfer it to the wallet",
+    "deadline_days": 3,
+    "owner": "cloud-agent"
+  },
+  {
+    "id": "RC-009",
+    "title": "Review the relay board and assign this week's lanes",
+    "deadline_days": 6,
+    "owner": "planner"
+  }
+]

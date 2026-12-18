@@ -1,0 +1,14 @@
+Round 2 is done — inbox updated with only the changes, core re-run with `--carry state-prev.json --verify-evidence --relay RELAY.md`, brief prepended to RELAY.md.
+
+**TODAY'S ONE DECISION:** None — no decision required today. Both open approvals are settled (RC-002 approved, RC-008 rejected).
+
+**NEXT ACTION:** [planner] start: [RC-001] Free card game contest: build + submit — due in 1d
+
+Board: 7 tasks · P0 2 · P1 2 · P2 1 · rejected 1 · unverified 1
+Load: cloud agent 3, planner 1, human 1
+
+What changed since round 1:
+- **RC-002** ($0.50 paid contest) → released from BLOCKED into P0 as "human-approved, ready for handoff". Per your instruction and the skill's rules, I did not execute the spend — it needs a separate handoff.
+- **RC-008** (claim prize + transfer) → REJECTED, kept as decision history, not executed.
+- **RC-001** → new inbox entry won on id; owner is now **planner**, who says they're already building it. Note this means cloud agent no longer owns that lane, so planner's copy is the live one rather than an extra task.
+- Carried forward by code (not by hand): RC-004, RC-009, RC-005, RC-006.

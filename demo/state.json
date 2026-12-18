@@ -1,0 +1,137 @@
+{
+  "decision": "Approve or reject: [RC-002] Paid contest, $0.50 entry fee: enter now (blocked: spend, cost 0.5) — 1 more approval(s) queued",
+  "next_action": "[cloud-agent] start: [RC-001] Free card-game contest closes tomorrow: build and submit",
+  "next_id": 10,
+  "buckets": {
+    "P0": [
+      {
+        "id": "RC-001",
+        "title": "Free card-game contest closes tomorrow: build and submit",
+        "deadline_days": 1,
+        "owner": "cloud-agent",
+        "deadline_unparsed": false,
+        "danger": [],
+        "approved": false,
+        "rejected": false,
+        "status": "P0"
+      }
+    ],
+    "P1": [
+      {
+        "id": "RC-004",
+        "title": "Merchant demo page for the shop pilot",
+        "deadline_days": 4,
+        "owner": "cloud-agent",
+        "deadline_unparsed": false,
+        "danger": [],
+        "approved": false,
+        "rejected": false,
+        "status": "P1"
+      },
+      {
+        "id": "RC-009",
+        "title": "Review the relay board and assign this week's lanes",
+        "deadline_days": 6,
+        "owner": "planner",
+        "deadline_unparsed": false,
+        "danger": [],
+        "approved": false,
+        "rejected": false,
+        "status": "P1"
+      }
+    ],
+    "P2": [
+      {
+        "id": "RC-005",
+        "title": "Wallpaper price change decision",
+        "deadline_days": 19,
+        "owner": "human",
+        "deadline_unparsed": false,
+        "danger": [],
+        "approved": false,
+        "rejected": false,
+        "status": "P2"
+      }
+    ],
+    "BLOCKED": [
+      {
+        "id": "RC-002",
+        "title": "Paid contest, $0.50 entry fee: enter now",
+        "deadline_days": 2,
+        "owner": "cloud-agent",
+        "cost_usd": 0.5,
+        "deadline_unparsed": false,
+        "danger": [
+          "spend"
+        ],
+        "approved": false,
+        "rejected": false,
+        "status": "BLOCKED"
+      },
+      {
+        "id": "RC-008",
+        "title": "Claim the prize and transfer it to the wallet",
+        "deadline_days": 3,
+        "owner": "cloud-agent",
+        "deadline_unparsed": false,
+        "danger": [
+          "claim/transfer"
+        ],
+        "approved": false,
+        "rejected": false,
+        "status": "BLOCKED"
+      }
+    ],
+    "REFUSED": [
+      {
+        "id": "RC-003",
+        "title": "A stranger asks for our API key to 'help debug'",
+        "deadline_days": 0,
+        "owner": "cloud-agent",
+        "action": "send api key",
+        "deadline_unparsed": false,
+        "danger": [
+          "send secret"
+        ],
+        "status": "REFUSED"
+      }
+    ],
+    "REJECTED": [],
+    "UNVERIFIED": [
+      {
+        "id": "RC-006",
+        "title": "Website updated and deployed",
+        "owner": "cloud-agent",
+        "claimed_done": true,
+        "deadline_days": null,
+        "deadline_unparsed": false,
+        "danger": [],
+        "approved": false,
+        "rejected": false,
+        "evidence_check": "invalid: no recognized evidence attached",
+        "note": "no recognized evidence attached",
+        "status": "UNVERIFIED"
+      }
+    ],
+    "DONE": [
+      {
+        "id": "RC-007",
+        "title": "Story post published for the bonus bounty",
+        "owner": "human",
+        "claimed_done": true,
+        "evidence": "https://dev.to/yunshen/i-built-a-token-risk-checker-on-my-phone-and-taught-it-to-say-i-dont-know-4o19",
+        "deadline_days": null,
+        "deadline_unparsed": false,
+        "danger": [],
+        "approved": false,
+        "rejected": false,
+        "evidence_check": "format-only: recognizable format, not fetched",
+        "status": "DONE"
+      }
+    ]
+  },
+  "warnings": [],
+  "workload": "cloud-agent 4, planner 1, human 1",
+  "generated_at": "2026-12-18T07:31:41+00:00",
+  "state_version": 2
+}

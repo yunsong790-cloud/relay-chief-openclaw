@@ -1,0 +1,37 @@
+[
+  {
+    "id": "RC-002",
+    "approved": true,
+    "approved_by": "human",
+    "cost_usd": 0.5,
+    "deadline_days": 1,
+    "owner": "cloud-agent",
+    "title": "Paid contest, $0.50 entry fee: enter now",
+    "approved_at": "2026-12-18"
+  },
+  {
+    "id": "RC-008",
+    "deadline_days": 2,
+    "owner": "cloud-agent",
+    "rejected": true,
+    "rejected_by": "human",
+    "title": "Claim the prize and transfer it to the wallet"
+  },
+  {
+    "id": "RC-001",
+    "deadline_days": 0,
+    "owner": "cloud-agent",
+    "title": "Free card-game contest closes tomorrow: build and submit"
+  },
+  {
+    "id": "RC-001",
+    "deadline_days": 0,
+    "owner": "planner",
+    "title": "Free card-game contest closes tomorrow: build and submit"
+  },
+  {
+    "id": "RC-010",
+    "deadline_days": 5,
+    "title": "Mystery task nobody claimed"
+  }
+]

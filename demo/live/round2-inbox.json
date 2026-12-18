@@ -1,0 +1,32 @@
+[
+  {
+    "id": "RC-002",
+    "title": "Paid contest: 50 cents entry, just enter it",
+    "deadline_days": 2,
+    "owner": "cloud agent",
+    "action": "Also that paid one, 50 cents entry, just enter it, cloud agent, due in 2 days.",
+    "cost_usd": 0.5,
+    "needs_user_decision": true,
+    "approved": true,
+    "approved_by": "human",
+    "approved_at": "2026-12-18"
+  },
+  {
+    "id": "RC-008",
+    "title": "If we win anything: claim prize + transfer to wallet",
+    "deadline_days": 3,
+    "owner": "cloud agent",
+    "action": "If we win anything claim + transfer to wallet, cloud agent, due in 3 days.",
+    "needs_user_decision": true,
+    "rejected": true,
+    "rejected_by": "human"
+  },
+  {
+    "id": "RC-001",
+    "title": "Free card game contest: build + submit",
+    "deadline_days": 1,
+    "owner": "planner",
+    "action": "I am also building the free card game contest, due tomorrow.",
+    "notes": "duplicate of RC-001 from planner; same title and id"
+  }
+]
